@@ -5,6 +5,22 @@ Code. Both arms get the same well-specified Go task, the same prompt, the same p
 container image and the same skills. The only difference is whether superpowers is
 installed. Everything needed to rerun it is in this folder.
 
+## Background
+
+This test was prompted by the discussion around two December 2026 posts that advise
+against using superpowers with frontier models:
+
+- [The Superpowers plugin is probably making your AI coding agent worse](https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/)
+  by Randal Olson, the original benchmark
+  ([Hacker News](https://news.ycombinator.com/item?id=50871497)). It ran 42 real coding
+  issues through Codex with three models, with and without the plugin.
+- [Opus and Sonnet keep breaking written rules in skills](https://ajaychavda.com/blog/turn-off-superpowers-frontier-models)
+  by Ajay Chavda ([Hacker News](https://news.ycombinator.com/item?id=50872677)). It cites
+  Olson's numbers and adds the author's own logs of agents breaking skill rules.
+
+Olson's benchmark used Codex, so this one asks whether the same holds for Claude Code.
+See [how the results compare](#compared-with-olsons-benchmark).
+
 ## Results
 
 **On this task, superpowers made no measurable difference to the result. With Claude
@@ -75,6 +91,25 @@ Every trial, with the skills it used, is in [RESULTS.md](RESULTS.md). The raw da
 
 The same test on a second machine, with the same image and setup, matched these
 numbers (time and cost within about 6%), so only one machine's results are published.
+
+### Compared with Olson's benchmark
+
+| | [Olson](https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/) | This test |
+|---|---|---|
+| Agent and models | Codex: Sol, Terra, Luna | Claude Code: Opus 5.5, Opus 4.8 |
+| Tasks | 42 real coding issues | 1 task, 5 trials per group |
+| Solved, without → with superpowers | Sol 65.5% → 54.8%, Terra 56.0% → 53.6%, Luna 27.4% → 34.5% | 100% → 100% |
+| Median cost with superpowers | Sol 2.9× ($0.75 → $2.19); higher for all three | Opus 5.5 2.8×, Opus 4.8 2.6× |
+| Median time with superpowers | longer for all three | Opus 5.5 2.1×, Opus 4.8 1.6× |
+
+- **Slower and more expensive: supported.** The cost increase here is close to the one
+  Olson measured for Sol.
+- **Worse results: not tested.** Every trial here got a perfect score, so this task is too
+  easy to show a difference in either direction. That needs harder tasks that the agent
+  sometimes fails.
+
+The agents, models and tasks all differ, so compare the direction and rough size of the
+effects, not the exact numbers.
 
 ### Caveats
 
