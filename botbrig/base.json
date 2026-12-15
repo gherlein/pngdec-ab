@@ -1,0 +1,32 @@
+{
+  "//": "Base botbrig config. pngdec-ab.sh copies it per trial and fills in workspace.source, mounts.agent_folder and skills.store. The image is pinned by digest (Claude Code 2.1.341, Go 1.27.5, image ID 23911d41c81d).",
+  "image": "ghcr.io/gherlein/botbrig@sha256:176b7fa57ffc4e926cf0146045eb44eb4c6ce5c561d7522fd6b9768e93fd8008",
+  "workspace": {
+    "source": "SET-PER-TRIAL",
+    "mount": "work",
+    "mode": "rw",
+    "ssh": false,
+    "usb": false
+  },
+  "network": {
+    "mode": "allowlist",
+    "allow": [
+      "api.anthropic.com",
+      "statsig.anthropic.com",
+      "platform.claude.com"
+    ],
+    "log": true
+  },
+  "mounts": {
+    "agent_folder": "SET-PER-TRIAL"
+  },
+  "skills": {
+    "store": "../skills-store",
+    "include": [
+      "go-build-and-deps",
+      "go-develop-and-test",
+      "go-quality-and-diagnostics"
+    ]
+  },
+  "host_login": true
+}

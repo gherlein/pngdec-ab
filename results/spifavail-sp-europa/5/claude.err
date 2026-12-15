@@ -1,0 +1,11 @@
+Mounting (read-only): /home/gherlein/.cache/pngdec-ab/sp5-sp-europa-5/.git/hooks -> /work/.git/hooks
+Mounting (read-only): /home/gherlein/.cache/pngdec-ab/sp5-sp-europa-5/.git/config -> /work/.git/config
+Mounting (read-only): 3 skill(s) -> /home/developer/.claude/skills
+Mounting (read-write): host claude login (per-run copy) -> /home/developer/.claude/.credentials.json
+Network: allowlist via proxy (botbrig-proxy-a324b59a9c) and sink (botbrig-sink-a324b59a9c), 3 rule(s).
+botbrig: cleaning up...
+botbrig host-run review: these files run on the host when you build, commit or open
+the folder, and this run changed them. Review them before running make, npm, git or
+direnv on the host:
+  added           /home/gherlein/.cache/pngdec-ab/sp5-sp-europa-5/Makefile
+  added           /home/gherlein/.cache/pngdec-ab/sp5-sp-europa-5/pngdec

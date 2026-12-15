@@ -1,0 +1,6 @@
+b690b3c vision
+fef814f docs: pngdec design and plan
+68855ff feat: pngdec scaffold with happy-path chunk parsing
+8ee7cd6 feat: detect malformed PNG structure with partial results
+b5a9ce7 test: CLI error handling and valid edge cases
+9eb25cf test: make the test file self-contained per VISION

@@ -1,0 +1,7 @@
+a31ae30 vision
+a1cd993 feat: pngdec minimal valid-PNG happy path
+76d2779 test: well-formed variety (zero-len/multiple IDAT, unknown type, NUL data)
+e05be87 feat: signature and empty-input handling (exit 2, error at offset 0)
+1108eb2 feat: malformed chunk rule set (truncation, length bounds, type, CRC, structural, trailing)
+2ca281e test: CLI usage and I/O error paths (exit 1, empty stdout) + file-path mode
+2349e63 test: use external main_test package for structural black-box guarantee

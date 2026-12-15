@@ -1,0 +1,32 @@
+{
+  "//": "pngdec A/B base config. pngdec-ab.sh copies this per trial and fills in workspace.source and mounts.agent_folder. Pinned image => same Claude Code and Go on every host.",
+  "image": "ghcr.io/gherlein/botbrig@sha256:c6e3810eb48f38f6953d5e5d887dd0b6d79aa9a0f2ad8cef7636e2b308f446e2",
+  "workspace": {
+    "source": "/home/gherlein/.cache/pngdec-ab/bb-sp-europa-2",
+    "mount": "work",
+    "mode": "rw",
+    "ssh": false,
+    "usb": false
+  },
+  "network": {
+    "mode": "allowlist",
+    "allow": [
+      "api.anthropic.com",
+      "statsig.anthropic.com",
+      "platform.claude.com"
+    ],
+    "log": true
+  },
+  "mounts": {
+    "agent_folder": "/home/gherlein/.cache/pngdec-ab/bb-sp-europa-2.home"
+  },
+  "skills": {
+    "store": "/home/gherlein/pngdec-ab/skills-store",
+    "include": [
+      "go-build-and-deps",
+      "go-develop-and-test",
+      "go-quality-and-diagnostics"
+    ]
+  },
+  "host_login": true
+}

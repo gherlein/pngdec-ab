@@ -1,0 +1,19 @@
+{
+  "host": "europa",
+  "mode": "botbrig:nosp",
+  "image": "id:23911d41c81d",
+  "image_ref": "ghcr.io/gherlein/botbrig:latest",
+  "claude": "2.1.341 (Claude Code)",
+  "go": "go version go1.27.5 linux/amd64",
+  "model": "claude-opus-4-8",
+  "max_time": "90m",
+  "task_commit": "d8338fea08ff286ed82cca38a04df32400eb8741",
+  "task_dirty": "0",
+  "superpowers": "absent",
+  "plugins": "",
+  "skills": "go-build-and-deps,go-develop-and-test,go-quality-and-diagnostics",
+  "skills_store_sha": "9e8d1b9a6aec",
+  "user_claude_md": "",
+  "prompt": "sp-if-available",
+  "prompt_sha": "49ec52561ef7"
+}

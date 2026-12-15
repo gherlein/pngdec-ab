@@ -1,0 +1,7 @@
+# Built by ./pngdec-ab.sh setup
+homes/sp/
+# The pngdec task (VISION.md, anchor/, scorer/), fetched separately; see README
+task
+# Built binaries
+results/*/*/pngdec
+*.tar

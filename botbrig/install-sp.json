@@ -1,0 +1,7 @@
+{
+  "//": "Used by ./pngdec-ab.sh setup: installs the superpowers plugin into homes/sp from inside the container, so its recorded paths are the paths the agent sees. Needs GitHub; no login.",
+  "image": "ghcr.io/gherlein/botbrig@sha256:176b7fa57ffc4e926cf0146045eb44eb4c6ce5c561d7522fd6b9768e93fd8008",
+  "workspace": { "source": "../homes/sp", "mount": "work", "mode": "ro", "ssh": false, "usb": false },
+  "network": { "mode": "allowlist", "allow": ["github.com", "api.github.com", "codeload.github.com", "*.githubusercontent.com"], "log": true },
+  "mounts": { "agent_folder": "../homes/sp" }
+}

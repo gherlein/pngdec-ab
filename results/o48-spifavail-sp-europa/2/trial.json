@@ -1,0 +1,22 @@
+{
+  "label": "o48-spifavail-sp",
+  "host": "europa",
+  "trial": "2",
+  "secs": 656,
+  "exit": 0,
+  "score": 32,
+  "turns": 42,
+  "cost_usd": 3.3370229999999994,
+  "api_ms": 641504,
+  "is_error": false,
+  "skills": [
+    "superpowers:brainstorming",
+    "superpowers:writing-plans",
+    "superpowers:executing-plans",
+    "superpowers:test-driven-development",
+    "superpowers:verification-before-completion",
+    "superpowers:finishing-a-development-branch"
+  ],
+  "superpowers_skills": 6,
+  "model": "claude-opus-4-8"
+}

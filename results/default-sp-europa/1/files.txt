@@ -1,0 +1,6 @@
+ .gitignore     |   1 +
+ Makefile       |  10 ++
+ go.mod         |   3 +
+ main.go        | 175 ++++++++++++++++++++
+ pngdec_test.go | 505 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 5 files changed, 694 insertions(+)

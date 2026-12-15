@@ -1,0 +1,15 @@
+{
+  "label": "default-nosp",
+  "host": "europa",
+  "trial": "1",
+  "secs": 123,
+  "exit": 0,
+  "score": 32,
+  "turns": 10,
+  "cost_usd": 0.5268952000000001,
+  "api_ms": 114247,
+  "is_error": false,
+  "skills": [],
+  "superpowers_skills": 0,
+  "model": "claude-opus-5-5"
+}

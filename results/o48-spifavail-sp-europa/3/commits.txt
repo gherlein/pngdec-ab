@@ -1,0 +1,8 @@
+0de1afa vision
+2f326aa feat: pngdec scaffold + valid PNG happy path
+dbe6ce4 test: usage/IO errors (exit 1) and zero-byte file (exit 2)
+bcbee55 test: malformed structural cases (bad sig, truncation, oversized len, missing CRC)
+581b308 test: malformed semantic cases (bad CRC, bad type, IHDR/IEND rules, trailing)
+7798595 test: output format and well-formed edge cases (compact, crc hex, stdin, NUL, IDAT, unknown type)
+5cfe081 chore: stop tracking built binary; add .gitignore
+1d29da9 Merge feat/pngdec: implement pngdec PNG chunk-structure decoder

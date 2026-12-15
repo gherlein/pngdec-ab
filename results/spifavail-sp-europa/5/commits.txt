@@ -1,0 +1,6 @@
+09d4242 vision
+fd06fa9 docs: pngdec design
+bcf0f09 feat: pngdec scaffold, subprocess test harness, valid-file output
+cbdbf19 feat: enforce PNG well-formedness rules with partial results
+6f93a96 feat: argument handling, stdin input, and I/O error exit codes
+9d7e2ef fix: report per-chunk errors in ascending offset order

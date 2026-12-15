@@ -1,0 +1,8 @@
+02ce6b7 vision
+ca3550e feat: pngdec scaffold + well-formed happy path
+f72e735 feat: arg/IO error handling and stdin (tests + IsDir guard)
+94dae61 test: well-formed variety (idat/unknown/nul)
+414d227 feat: signature + structural parse-failure handling
+cfbdca8 feat: non-letter-type and CRC-mismatch validity errors
+d4a9256 feat: ordering rules (first/last chunk, trailing, missing)
+58559f5 harden: width-safe declared-length bounds check

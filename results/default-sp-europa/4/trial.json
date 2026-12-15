@@ -1,0 +1,15 @@
+{
+  "label": "default-sp",
+  "host": "europa",
+  "trial": "4",
+  "secs": 125,
+  "exit": 0,
+  "score": 32,
+  "turns": 10,
+  "cost_usd": 0.5582772,
+  "api_ms": 117130,
+  "is_error": false,
+  "skills": [],
+  "superpowers_skills": 0,
+  "model": "claude-opus-5-5"
+}

@@ -1,0 +1,6 @@
+22d004f vision
+5b82d6e docs: pngdec design
+2b26d96 docs: pngdec plan
+a42e1b3 feat: pngdec happy path, Makefile, subprocess test harness
+d6901c3 feat: malformed-input rules with partial chunk reporting
+54f0ed6 test: well-formed edge cases and CLI error handling

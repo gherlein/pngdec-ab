@@ -1,0 +1,7 @@
+7857605 vision
+f5e8688 feat: parser parse([]byte) result with chunk-structure rules
+03fc108 feat: encode(result) to exact compact JSON
+64647f0 feat: CLI wiring (args, file/stdin, exit codes)
+88822b3 test: black-box acceptance suite and Makefile
+61b734b Merge pngdec implementation
+8eecbbc docs: pngdec design and implementation plan

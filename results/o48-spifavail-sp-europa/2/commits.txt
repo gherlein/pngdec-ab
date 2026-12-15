@@ -1,0 +1,5 @@
+1efece3 vision
+0af10a7 chore: module, Makefile, and build skeleton
+4027e35 test: black-box subprocess suite for pngdec (RED)
+9afb3d3 feat: implement pngdec structural PNG chunk decoder
+3d61d0d fix: overflow-safe declared-length bounds check

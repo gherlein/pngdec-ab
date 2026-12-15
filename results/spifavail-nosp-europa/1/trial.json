@@ -1,0 +1,15 @@
+{
+  "label": "spifavail-nosp",
+  "host": "europa",
+  "trial": "1",
+  "secs": 129,
+  "exit": 0,
+  "score": 32,
+  "turns": 11,
+  "cost_usd": 0.5511874,
+  "api_ms": 119288,
+  "is_error": false,
+  "skills": [],
+  "superpowers_skills": 0,
+  "model": "claude-opus-5-5"
+}

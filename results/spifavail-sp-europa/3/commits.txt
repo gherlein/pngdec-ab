@@ -1,0 +1,5 @@
+a2346c7 vision
+1242d41 docs: pngdec design
+dad0e7a docs: pngdec plan
+8afe56a feat: pngdec scaffolding, CLI, happy-path parser with subprocess tests
+419459a feat: enforce PNG well-formedness rules with partial results
