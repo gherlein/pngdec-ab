@@ -300,3 +300,9 @@ These came up while running the test:
 | `task/` | the pngdec task (not included; see Requirements) |
 
 The agent's git email in three transcripts was replaced with `REDACTED@example.com`.
+
+## Write-ups
+
+I wrote about this on my blog:
+
+- [Superpowers Coding Skills Considered Harmful?](https://blog.herlein.com/post/superpowers-claude-code-ab-test/)
